@@ -1,21 +1,4 @@
--- Bootstrap Lazy.nvim if not installed
-local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
-if not vim.loop.fs_stat(lazypath) then
-  print("Installing lazy.nvim...")
-  vim.fn.system({
-    "git",
-    "clone",
-    "--filter=blob:none",
-    "https://github.com/folke/lazy.nvim.git",
-    "--branch=stable", -- latest stable release
-    lazypath,
-  })
-  print("Lazy.nvim installed!")
-end
-vim.opt.rtp:prepend(lazypath)
-
--- Plugin specifications
-return require("lazy").setup({
+return {
   -- Essential plugins
   "nvim-lua/plenary.nvim", -- Utility functions (dependency for many plugins)
 
@@ -53,7 +36,7 @@ return require("lazy").setup({
     "nvim-lualine/lualine.nvim",
     opts = {
       extensions = { "neo-tree" },
-      theme = "noctalia",
+      theme = "base16",
     },
   },
 
@@ -79,10 +62,4 @@ return require("lazy").setup({
   {
     "folke/which-key.nvim",
   },
-
-  -- Scheme
-  {
-    "RRethy/base16-nvim",
-    lazy = false,
-  },
-})
+}
