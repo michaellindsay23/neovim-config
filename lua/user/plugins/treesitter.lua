@@ -26,6 +26,9 @@
         "markdown",
         "markdown_inline",
         "typst",
+        "vim",
+        "html",
+        "javascript",
       },
     },
   }
