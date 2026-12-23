@@ -15,9 +15,11 @@ return {
       completion = {
         keyword = { range = "prefix" },
 
-        selection = {
-          preselect = true,
-        },
+        list = {
+          selection = {
+            preselect = true,
+          },
+        }
       },
 
       keymap = {
@@ -38,8 +40,6 @@ return {
     "folke/lazydev.nvim",
 
     opts = {
-    	fuzzy = { implementaion = "prefer_rust_with_warning" },
-
       library = {
         { path = "snacks.nvim" },
       },
