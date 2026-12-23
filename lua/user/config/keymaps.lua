@@ -12,11 +12,15 @@ map("n", "<Tab>", ">>", { desc = "indent line" })
 map("n", "<S-Tab>", "<<", { desc = "unindent line" })
 
 -- Quitting
-map("n", "<leader>q", ":q<Enter>", { desc = "quit" })
-map("n", "<leader>wq", ":wq<Enter>", { desc = "write quit" })
+map("n", "<leader>q", "<cmd>q<CR>", { desc = "quit" })
+map("n", "<leader>wq", "<cmd>wq<CR>", { desc = "write quit" })
 
 -- Write
-map("n", "<leader>ww", ":w<Enter>", { desc = "write" })
+map("n", "<leader>ww", "<cmd>w<CR>", { desc = "write" })
 
 -- Terminal
-map("n", "<leader>t", ":term<Enter>", { desc = "terminal" })
+map("n", "<leader>t", "<cmd>term<CR>", { desc = "terminal" })
+map("t", "<esc>", "<C-\\><C-n>", { desc = "escape terminal mode" })
+
+-- Neotree
+map("n", "<leader>n", "<cmd>Neotree<CR>", { desc = "Neotree" })
