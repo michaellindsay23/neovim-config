@@ -4,5 +4,3 @@ return { 'RRethy/base16-nvim',
     if ok then matugen.setup() end
   end,
 }
-
-
