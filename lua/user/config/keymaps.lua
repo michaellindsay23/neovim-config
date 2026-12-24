@@ -10,6 +10,8 @@ map("n", "<M-Right>", "<C-w>l", { desc = "Go to right window" })
 -- Indenting
 map("n", "<Tab>", ">>", { desc = "indent line" })
 map("n", "<S-Tab>", "<<", { desc = "unindent line" })
+map("v", "<Tab>", ">", { desc = "indent line" })
+map("v", "<S-Tab>", "<", { desc = "unindent line" })
 
 -- Quitting
 map("n", "<leader>q", "<cmd>q<CR>", { desc = "quit" })
