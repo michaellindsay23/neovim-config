@@ -2,6 +2,10 @@ return {
   {
     "stevearc/conform.nvim",
     dependencies = { "mason.nvim" },
+    formatters_by_ft = {
+      lua = { "stylua" },
+      rust = { "rustfmt" },
+    },
     keys = {
       {
         "<leader>W",
