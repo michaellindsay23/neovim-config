@@ -1,6 +1,16 @@
 -- https://github.com/loctvl842/nvim/blob/master/lua/beastvim/plugins/lsp.lua
 
 return {
+  -- Language Server Protocol support
+  {
+    "neovim/nvim-lspconfig", -- Base LSP configurations
+    dependencies = {
+      -- Server installation manager
+      "williamboman/mason.nvim",
+      "williamboman/mason-lspconfig.nvim",
+    },
+  },
+
   {
     "mason-org/mason.nvim",
     cmd = "Mason",

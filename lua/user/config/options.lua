@@ -8,7 +8,12 @@ vim.o.expandtab = true -- Expand tab to spaces so that tabs are spaces
 
 -- Break line at predefined characters
 vim.o.linebreak = true
+
 -- Character to show before the lines that have been soft-wrapped
 vim.o.showbreak = "↪"
 
-vim.opt.number = true
+-- Show line numbers
+vim.o.number = true
+
+-- Auto indent lines
+vim.o.autoindent = true
