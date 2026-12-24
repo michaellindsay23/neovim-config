@@ -24,6 +24,8 @@ return {
 
       keymap = {
         preset = "enter",
+        ["<Tab>"] = { "select_next" },
+        ["<S-Tab>"] = { "select_prev" },
       },
 
       fuzzy = { implementation = "rust" },
